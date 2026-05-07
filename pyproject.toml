@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "wxauto-qt"
+version = "0.1.0"
+description = "WeChat automation controller for Qt-based WeChat 4.x (mmui::MainWindow)"
+license = {text = "MIT"}
+readme = "README.md"
+authors = [{name = "Wan Zhichao"}]
+keywords = ["wechat", "automation", "uiautomation", "wxauto", "qt"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: Microsoft :: Windows",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+requires-python = ">=3.8"
+dependencies = [
+    "uiautomation>=2.0",
+    "pywin32",
+    "pyperclip",
+]
+
+[project.urls]
+Homepage = "https://github.com/PiSamC/wxauto-qt"
+Repository = "https://github.com/PiSamC/wxauto-qt"
